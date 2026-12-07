@@ -25,7 +25,7 @@ A hands-on Windows Server Active Directory lab extending the **AvaTech** (`Serve
 
 ## Shares Overview
 
-![Configured SMB Shares on ServerLab2026DC](screenshots/01-file-server-shares.png)
+![Configured SMB Shares on ServerLab2026DC](screenshots/2-client-mapped-drive.png)
 
 ## Client Verification
 
