@@ -1,4 +1,5 @@
 # Storage-Serivce-and-Mapping-Drive-Lab (`ServerLab.local`)
+# Active Directory File Server & GPO Drive Mapping Lab (`ServerLab.local`)
 
 A hands-on Windows Server Active Directory lab extending the **AvaTech** (`ServerLab.local`) environment to deploy shared network folders via **File and Storage Services**, enforce least-privilege **Share** and **NTFS** permissions, and map network drives dynamically using **Group Policy Preferences (Drive Maps)**.
 
@@ -25,7 +26,7 @@ A hands-on Windows Server Active Directory lab extending the **AvaTech** (`Serve
 
 ## Shares Overview
 
-![Configured SMB Shares on ServerLab2026DC](screenshots/2-client-mapped-drive.png)
+![Configured SMB Shares on ServerLab2026DC](screenshots/01-file-server-shares.png)
 
 ## Client Verification
 
