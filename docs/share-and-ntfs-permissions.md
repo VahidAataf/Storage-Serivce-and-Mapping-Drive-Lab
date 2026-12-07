@@ -12,7 +12,7 @@ All shared folders were created under `C:\shares$` on `ServerLab2026DC` and publ
 | `C:\shares$\Dep_Sales$` | `Dep_Sales$` | Sales team documents and reports (`G_Sales`) |
 | `C:\shares$\HR_Confidential$` | `HR_Confidential$` | Restricted HR records accessed via nested group membership (`G_HR` -> `G_Confidential_Shared_Access`) |
 
-![NTFS Security Permissions](screenshots/03-ntfs-security-permissions.png)
+![NTFS Security Permissions](../screenshots/03-ntfs-security-permissions.png)
 
 ## Permission Strategy: Share vs. NTFS
 
@@ -24,4 +24,4 @@ Effective network access is bounded by the intersection of **Share Permissions**
   * Granted `Read & execute` / `List folder contents` on `public$` for standard domain users without exposing sensitive departmental folders.
   * Disabled inheritance and removed broad `Users` access on restricted/departmental folders where isolation is required, assigning `Modify` to the relevant security group (`G_IT_Support`, `G_Developers`, `G_Sales`, or `G_Confidential_Shared_Access`).
 
-![Advanced Security Settings](screenshots/04-advanced-security-inheritance.png)
+![Advanced Security Settings](../screenshots/04-advanced-security-inheritance.png)
